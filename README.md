@@ -144,47 +144,64 @@
 
 ---
 
+---
+
 ### 🛠️ Technical Stack
 
 <div align="center">
 
 **Systems & Core Languages**  
 <br/>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=cpp,c,py,arduino,postgres,linux&theme=dark" />
-</a>
-<br/>
-<img src="https://img.shields.io/badge/x86_Assembly-1e293b?style=flat-square&logo=assemblyscript&logoColor=4ade80" />
-<img src="https://img.shields.io/badge/POSIX_Threads-1e293b?style=flat-square&logo=linux&logoColor=4ade80" />
+<img src="https://img.shields.io/badge/C++-1e293b?style=for-the-badge&logo=c%2B%2B&logoColor=38bdf8" />
+<img src="https://img.shields.io/badge/C-1e293b?style=for-the-badge&logo=c&logoColor=94a3b8" />
+<img src="https://img.shields.io/badge/Python-1e293b?style=for-the-badge&logo=python&logoColor=facc15" />
+<img src="https://img.shields.io/badge/x86_Assembly-1e293b?style=for-the-badge&logo=assemblyscript&logoColor=4ade80" />
+<img src="https://img.shields.io/badge/Arduino_C-1e293b?style=for-the-badge&logo=arduino&logoColor=2dd4bf" />
+<img src="https://img.shields.io/badge/SQL-1e293b?style=for-the-badge&logo=postgresql&logoColor=60a5fa" />
+<img src="https://img.shields.io/badge/Linux-1e293b?style=for-the-badge&logo=linux&logoColor=facc15" />
 
 <br/>
 
 **Data Science, ML & BI**  
 <br/>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,pandas,numpy&theme=dark" />
-</a>
-<br/>
-<img src="https://img.shields.io/badge/Power_BI-1e293b?style=flat-square&logo=powerbi&logoColor=F2C811" />
-<img src="https://img.shields.io/badge/Seaborn-1e293b?style=flat-square&logo=python&logoColor=4ade80" />
-<img src="https://img.shields.io/badge/Plotly-1e293b?style=flat-square&logo=plotly&logoColor=a78bfa" />
+<img src="https://img.shields.io/badge/Scikit--Learn-1e293b?style=for-the-badge&logo=scikitlearn&logoColor=fb923c" />
+<img src="https://img.shields.io/badge/TensorFlow-1e293b?style=for-the-badge&logo=tensorflow&logoColor=f97316" />
+<img src="https://img.shields.io/badge/PyTorch-1e293b?style=for-the-badge&logo=pytorch&logoColor=f87171" />
+<img src="https://img.shields.io/badge/Pandas-1e293b?style=for-the-badge&logo=pandas&logoColor=e2e8f0" />
+<img src="https://img.shields.io/badge/NumPy-1e293b?style=for-the-badge&logo=numpy&logoColor=38bdf8" />
+<img src="https://img.shields.io/badge/Power_BI-1e293b?style=for-the-badge&logo=powerbi&logoColor=facc15" />
+<img src="https://img.shields.io/badge/Seaborn-1e293b?style=for-the-badge&logo=python&logoColor=4ade80" />
+<img src="https://img.shields.io/badge/Plotly-1e293b?style=for-the-badge&logo=plotly&logoColor=a78bfa" />
 
 <br/>
 
 **Frontend, Design & Automation**  
 <br/>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=figma,react,ts,html,css,selenium&theme=dark" />
-</a>
+<img src="https://img.shields.io/badge/Figma-1e293b?style=for-the-badge&logo=figma&logoColor=f472b6" />
+<img src="https://img.shields.io/badge/React-1e293b?style=for-the-badge&logo=react&logoColor=38bdf8" />
+<img src="https://img.shields.io/badge/TypeScript-1e293b?style=for-the-badge&logo=typescript&logoColor=60a5fa" />
+<img src="https://img.shields.io/badge/HTML5-1e293b?style=for-the-badge&logo=html5&logoColor=fb923c" />
+<img src="https://img.shields.io/badge/CSS3-1e293b?style=for-the-badge&logo=css3&logoColor=38bdf8" />
+<img src="https://img.shields.io/badge/n8n-1e293b?style=for-the-badge&logo=n8n&logoColor=fb7185" />
+<img src="https://img.shields.io/badge/Selenium-1e293b?style=for-the-badge&logo=selenium&logoColor=4ade80" />
+
 <br/>
-<img src="https://img.shields.io/badge/n8n-1e293b?style=flat-square&logo=n8n&logoColor=EA4B71" />
-<img src="https://img.shields.io/badge/System_Design-1e293b?style=flat-square&logo=diagram-next&logoColor=4ade80" />
-<img src="https://img.shields.io/badge/LaTeX-1e293b?style=flat-square&logo=latex&logoColor=38bdf8" />
+
+**Architecture & Documentation**  
+<br/>
+<img src="https://img.shields.io/badge/System_Design-1e293b?style=for-the-badge&logo=diagram-next&logoColor=4ade80" />
+<img src="https://img.shields.io/badge/LaTeX-1e293b?style=for-the-badge&logo=latex&logoColor=2dd4bf" />
+<img src="https://img.shields.io/badge/Excel-1e293b?style=for-the-badge&logo=microsoftexcel&logoColor=4ade80" />
+<img src="https://img.shields.io/badge/PowerPoint-1e293b?style=for-the-badge&logo=microsoftpowerpoint&logoColor=fb923c" />
 
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:064e3b&height=120&section=footer&text=Built%20with%20determinism%20%26%20clean%20architectures&fontSize=16&fontColor=4ade80&fontAlignY=65" width="100%" />
+
+<pre><code>&gt; architecture.verify()  --&gt;  [ deterministic: OK | memory_leaks: 0 | ready: true ]</code></pre>
+
+<sub>Built with determinism & clean architectures • <b>Muhammad Ahmad Raza</b> • <a href="mailto:ahmadraza987f@gmail.com">Get in touch</a></sub>
+
 </div>
