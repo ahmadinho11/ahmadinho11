@@ -36,8 +36,8 @@
         <li>📫 <strong>Reach me at:</strong> <a href="mailto:ahmadraza987f@gmail.com">ahmadraza987f@gmail.com</a></li>
       </ul>
     </td>
-    <td width="38%" valign="center" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=ahmadinho11&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4ade80&icon_color=4ade80&text_color=c9d1d9" width="100%" alt="GitHub Stats" />
+<td width="38%" valign="center" align="center">
+      <img src="https://streak-stats.demolab.com?user=ahmadinho11&theme=dark&hide_border=true&background=0D1117&stroke=1E293B&ring=4ADE80&fire=4ADE80&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=4ADE80&sideLabels=94A3B8&dates=64748B" width="100%" alt="GitHub Streak" />
     </td>
   </tr>
 </table>
