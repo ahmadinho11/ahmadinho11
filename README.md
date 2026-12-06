@@ -149,43 +149,42 @@
 <div align="center">
 
 **Systems & Core Languages**  
-![C++](https://img.shields.io/badge/C++-0f172a?style=for-the-badge&logo=c%2B%2B&logoColor=00599C)
-![C](https://img.shields.io/badge/C-0f172a?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![Python](https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=3776AB)
-![x86 Assembly](https://img.shields.io/badge/x86_Assembly-0f172a?style=for-the-badge&logo=assemblyscript&logoColor=4ade80)
-![Arduino C](https://img.shields.io/badge/Arduino_C-0f172a?style=for-the-badge&logo=arduino&logoColor=00979D)
-![SQL](https://img.shields.io/badge/SQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=4479A1)
+<br/>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=cpp,c,py,arduino,postgres,linux&theme=dark" />
+</a>
+<br/>
+<img src="https://img.shields.io/badge/x86_Assembly-1e293b?style=flat-square&logo=assemblyscript&logoColor=4ade80" />
+<img src="https://img.shields.io/badge/POSIX_Threads-1e293b?style=flat-square&logo=linux&logoColor=4ade80" />
+
+<br/>
 
 **Data Science, ML & BI**  
-![Machine Learning](https://img.shields.io/badge/Scikit--Learn-0f172a?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0f172a?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
-![Pandas](https://img.shields.io/badge/Pandas-0f172a?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-0f172a?style=for-the-badge&logo=numpy&logoColor=4DABCF)
-![Power BI](https://img.shields.io/badge/Power_BI-0f172a?style=for-the-badge&logo=powerbi&logoColor=F2C811)
-![Seaborn](https://img.shields.io/badge/Seaborn-0f172a?style=for-the-badge&logo=python&logoColor=4ade80)
-![Plotly](https://img.shields.io/badge/Plotly-0f172a?style=for-the-badge&logo=plotly&logoColor=3F4F75)
+<br/>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,pandas,numpy&theme=dark" />
+</a>
+<br/>
+<img src="https://img.shields.io/badge/Power_BI-1e293b?style=flat-square&logo=powerbi&logoColor=F2C811" />
+<img src="https://img.shields.io/badge/Seaborn-1e293b?style=flat-square&logo=python&logoColor=4ade80" />
+<img src="https://img.shields.io/badge/Plotly-1e293b?style=flat-square&logo=plotly&logoColor=a78bfa" />
+
+<br/>
 
 **Frontend, Design & Automation**  
-![Figma](https://img.shields.io/badge/Figma-0f172a?style=for-the-badge&logo=figma&logoColor=F24E1E)
-![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3&logoColor=1572B6)
-![n8n](https://img.shields.io/badge/n8n-0f172a?style=for-the-badge&logo=n8n&logoColor=EA4B71)
-![Selenium](https://img.shields.io/badge/Selenium-0f172a?style=for-the-badge&logo=selenium&logoColor=43B02A)
-
-**Architecture & Documentation**  
-![System Design](https://img.shields.io/badge/System_Design-0f172a?style=for-the-badge&logo=diagram-next&logoColor=4ade80)
-![LaTeX](https://img.shields.io/badge/LaTeX-0f172a?style=for-the-badge&logo=latex&logoColor=008080)
-![Excel](https://img.shields.io/badge/Excel-0f172a?style=for-the-badge&logo=microsoftexcel&logoColor=217346)
-![PowerPoint](https://img.shields.io/badge/PowerPoint-0f172a?style=for-the-badge&logo=microsoftpowerpoint&logoColor=B7472A)
+<br/>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=figma,react,ts,html,css,selenium&theme=dark" />
+</a>
+<br/>
+<img src="https://img.shields.io/badge/n8n-1e293b?style=flat-square&logo=n8n&logoColor=EA4B71" />
+<img src="https://img.shields.io/badge/System_Design-1e293b?style=flat-square&logo=diagram-next&logoColor=4ade80" />
+<img src="https://img.shields.io/badge/LaTeX-1e293b?style=flat-square&logo=latex&logoColor=38bdf8" />
 
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmadinho11&bg_color=0d1117&color=4ade80&line=4ade80&point=f8fafc&area=true&hide_border=true" width="100%" />
-  <br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:064e3b&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:064e3b&height=120&section=footer&text=Built%20with%20determinism%20%26%20clean%20architectures&fontSize=16&fontColor=4ade80&fontAlignY=65" width="100%" />
 </div>
