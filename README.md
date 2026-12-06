@@ -146,53 +146,55 @@
 
 ---
 
+---
+
 ### 🛠️ Technical Stack
 
 <div align="center">
 
-**Systems & Core Languages**  
+**✦ Systems & Core Languages ✦**  
 <br/>
-<img src="https://img.shields.io/badge/C++-1e293b?style=for-the-badge&logo=c%2B%2B&logoColor=38bdf8" />
-<img src="https://img.shields.io/badge/C-1e293b?style=for-the-badge&logo=c&logoColor=94a3b8" />
-<img src="https://img.shields.io/badge/Python-1e293b?style=for-the-badge&logo=python&logoColor=facc15" />
-<img src="https://img.shields.io/badge/x86_Assembly-1e293b?style=for-the-badge&logo=assemblyscript&logoColor=4ade80" />
-<img src="https://img.shields.io/badge/Arduino_C-1e293b?style=for-the-badge&logo=arduino&logoColor=2dd4bf" />
-<img src="https://img.shields.io/badge/SQL-1e293b?style=for-the-badge&logo=postgresql&logoColor=60a5fa" />
-<img src="https://img.shields.io/badge/Linux-1e293b?style=for-the-badge&logo=linux&logoColor=facc15" />
+<img src="https://img.shields.io/badge/c++-161b22?style=flat&logo=c%2B%2B&logoColor=7dd3fc" />
+<img src="https://img.shields.io/badge/c-161b22?style=flat&logo=c&logoColor=cbd5e1" />
+<img src="https://img.shields.io/badge/python-161b22?style=flat&logo=python&logoColor=fde047" />
+<img src="https://img.shields.io/badge/x86_assembly-161b22?style=flat&logo=assemblyscript&logoColor=86efac" />
+<img src="https://img.shields.io/badge/arduino_c-161b22?style=flat&logo=arduino&logoColor=5eead4" />
+<img src="https://img.shields.io/badge/sql-161b22?style=flat&logo=postgresql&logoColor=93c5fd" />
+<img src="https://img.shields.io/badge/linux-161b22?style=flat&logo=linux&logoColor=fde047" />
 
 <br/>
 
-**Data Science, ML & BI**  
+**✦ Data Science, ML & BI ✦**  
 <br/>
-<img src="https://img.shields.io/badge/Scikit--Learn-1e293b?style=for-the-badge&logo=scikitlearn&logoColor=fb923c" />
-<img src="https://img.shields.io/badge/TensorFlow-1e293b?style=for-the-badge&logo=tensorflow&logoColor=f97316" />
-<img src="https://img.shields.io/badge/PyTorch-1e293b?style=for-the-badge&logo=pytorch&logoColor=f87171" />
-<img src="https://img.shields.io/badge/Pandas-1e293b?style=for-the-badge&logo=pandas&logoColor=e2e8f0" />
-<img src="https://img.shields.io/badge/NumPy-1e293b?style=for-the-badge&logo=numpy&logoColor=38bdf8" />
-<img src="https://img.shields.io/badge/Power_BI-1e293b?style=for-the-badge&logo=powerbi&logoColor=facc15" />
-<img src="https://img.shields.io/badge/Seaborn-1e293b?style=for-the-badge&logo=python&logoColor=4ade80" />
-<img src="https://img.shields.io/badge/Plotly-1e293b?style=for-the-badge&logo=plotly&logoColor=a78bfa" />
+<img src="https://img.shields.io/badge/scikit--learn-161b22?style=flat&logo=scikitlearn&logoColor=fdba74" />
+<img src="https://img.shields.io/badge/tensorflow-161b22?style=flat&logo=tensorflow&logoColor=fb923c" />
+<img src="https://img.shields.io/badge/pytorch-161b22?style=flat&logo=pytorch&logoColor=fca5a5" />
+<img src="https://img.shields.io/badge/pandas-161b22?style=flat&logo=pandas&logoColor=f1f5f9" />
+<img src="https://img.shields.io/badge/numpy-161b22?style=flat&logo=numpy&logoColor=7dd3fc" />
+<img src="https://img.shields.io/badge/power_bi-161b22?style=flat&logo=powerbi&logoColor=fde047" />
+<img src="https://img.shields.io/badge/seaborn-161b22?style=flat&logo=python&logoColor=86efac" />
+<img src="https://img.shields.io/badge/plotly-161b22?style=flat&logo=plotly&logoColor=c4b5fd" />
 
 <br/>
 
-**Frontend, Design & Automation**  
+**✦ Frontend, Design & Automation ✦**  
 <br/>
-<img src="https://img.shields.io/badge/Figma-1e293b?style=for-the-badge&logo=figma&logoColor=f472b6" />
-<img src="https://img.shields.io/badge/React-1e293b?style=for-the-badge&logo=react&logoColor=38bdf8" />
-<img src="https://img.shields.io/badge/TypeScript-1e293b?style=for-the-badge&logo=typescript&logoColor=60a5fa" />
-<img src="https://img.shields.io/badge/HTML5-1e293b?style=for-the-badge&logo=html5&logoColor=fb923c" />
-<img src="https://img.shields.io/badge/CSS3-1e293b?style=for-the-badge&logo=css3&logoColor=38bdf8" />
-<img src="https://img.shields.io/badge/n8n-1e293b?style=for-the-badge&logo=n8n&logoColor=fb7185" />
-<img src="https://img.shields.io/badge/Selenium-1e293b?style=for-the-badge&logo=selenium&logoColor=4ade80" />
+<img src="https://img.shields.io/badge/figma-161b22?style=flat&logo=figma&logoColor=f9a8d4" />
+<img src="https://img.shields.io/badge/react-161b22?style=flat&logo=react&logoColor=7dd3fc" />
+<img src="https://img.shields.io/badge/typescript-161b22?style=flat&logo=typescript&logoColor=93c5fd" />
+<img src="https://img.shields.io/badge/html5-161b22?style=flat&logo=html5&logoColor=fdba74" />
+<img src="https://img.shields.io/badge/css3-161b22?style=flat&logo=css3&logoColor=7dd3fc" />
+<img src="https://img.shields.io/badge/n8n-161b22?style=flat&logo=n8n&logoColor=fda4af" />
+<img src="https://img.shields.io/badge/selenium-161b22?style=flat&logo=selenium&logoColor=86efac" />
 
 <br/>
 
-**Architecture & Documentation**  
+**✦ Architecture & Documentation ✦**  
 <br/>
-<img src="https://img.shields.io/badge/System_Design-1e293b?style=for-the-badge&logo=diagram-next&logoColor=4ade80" />
-<img src="https://img.shields.io/badge/LaTeX-1e293b?style=for-the-badge&logo=latex&logoColor=2dd4bf" />
-<img src="https://img.shields.io/badge/Excel-1e293b?style=for-the-badge&logo=microsoftexcel&logoColor=4ade80" />
-<img src="https://img.shields.io/badge/PowerPoint-1e293b?style=for-the-badge&logo=microsoftpowerpoint&logoColor=fb923c" />
+<img src="https://img.shields.io/badge/system_design-161b22?style=flat&logo=diagram-next&logoColor=86efac" />
+<img src="https://img.shields.io/badge/latex-161b22?style=flat&logo=latex&logoColor=5eead4" />
+<img src="https://img.shields.io/badge/excel-161b22?style=flat&logo=microsoftexcel&logoColor=86efac" />
+<img src="https://img.shields.io/badge/powerpoint-161b22?style=flat&logo=microsoftpowerpoint&logoColor=fdba74" />
 
 </div>
 
