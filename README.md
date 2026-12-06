@@ -1,99 +1,142 @@
 <div align="center">
 
-# Muhammad Ahmad Raza
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:064e3b&height=200&section=header&text=Muhammad%20Ahmad%20Raza&fontSize=42&fontColor=f8fafc&fontAlignY=38&desc=Data%20Science%20%40%20FAST-NUCES%20Islamabad&descSize=18&descColor=4ade80&descAlignY=60" width="100%" />
 
-**Data Science @ FAST-NUCES Islamabad**
+<!-- Animated Sub-headline -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=4ADE80&center=true&vCenter=true&width=750&lines=Data+Systems%2C+Analytics+%26+High-Performance+Computing;Bridging+Low-Level+C%2B%2B+Rigor+with+Statistical+Learning;Turning+Unstructured+Data+into+Intuitive+Products" alt="Typing SVG" />
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-raza-8a3727387/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmadraza987f@gmail.com)
+<br/>
 
----
-
-### <span style="color: #4ade80">Data Systems, Analytics & High-Performance Computing</span>
+<!-- Social & Contact Badges -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-raza-8a3727387/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmadraza987f@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmadinho11)
 
 </div>
 
-I am a Data Science undergraduate at FAST-NUCES Islamabad, building at the convergence of statistical learning, low-level system design, and product-focused user interfaces. My work focuses on taking raw, unstructured data and engineering the full lifecycle around it: from deterministic low-level ingestion pipelines and reproducible NLP workflows to production dashboards and polished front-end systems.
+---
 
-I treat software engineering and data science as tightly coupled disciplines. Rather than writing models in isolation, I structure clean architectures that balance algorithmic rigor, memory safety, and visual clarity—ensuring that complex pipelines translate into intuitive interfaces and reliable software.
+### ⚡ About Me
+
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <p>
+        I build at the convergence of <strong>statistical learning</strong>, <strong>low-level system design</strong>, and <strong>product-focused interfaces</strong>. My work spans the full data lifecycle—from deterministic, memory-safe ingestion pipelines in C/C++ and reproducible NLP workflows to executive BI dashboards and glassmorphic front-end systems.
+      </p>
+      <p>
+        Rather than treating models and software as separate disciplines, I architect end-to-end systems where algorithmic rigor translates directly into reliable, intuitive user experiences.
+      </p>
+      <ul>
+        <li>🔭 <strong>Currently building:</strong> High-throughput data pipelines & predictive analytics tools</li>
+        <li>🧠 <strong>Core philosophy:</strong> Deterministic performance under the hood, visual clarity on the surface</li>
+        <li>📫 <strong>Reach me at:</strong> <a href="mailto:ahmadraza987f@gmail.com">ahmadraza987f@gmail.com</a></li>
+      </ul>
+    </td>
+    <td width="38%" valign="center" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=ahmadinho11&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4ade80&icon_color=4ade80&text_color=c9d1d9" width="100%" alt="GitHub Stats" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Core Focus Areas
-
-- **Predictive Analytics & NLP:** Developing modular text processing and sentiment classification pipelines using Python, Pandas, Scikit-Learn, and TensorFlow to extract structured signals from sparse or noisy text datasets.
-- **Data Visualization & Business Intelligence:** Designing quantitative dashboards and automated reporting workflows with Power BI, Seaborn, and Matplotlib that turn dense operational metrics into clear decision pathways.
-- **Product & UI/UX Engineering:** Crafting glassmorphic design systems and interactive prototypes in Figma, followed by responsive web implementations with modern HTML5, CSS3, and component-level architecture.
-- **Systems & Algorithmic Foundations:** Implementing core data structures, concurrent process scheduling engines, and synchronized inter-process communication routines in C, C++, and x86 Assembly with strict bounds on memory and execution overhead.
-
----
-
-### Selected Repositories
+### 🎯 Core Focus Areas
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="left">
-        <a href="https://github.com/ahmadinho11/Obsidian">Obsidian Portal & Marketplace</a>
+      <h4>📊 Predictive Analytics & NLP</h4>
+      <p>Modular text-processing and sentiment classification pipelines using <strong>Python, Pandas, Scikit-Learn, and TensorFlow</strong> to extract structured signals from noisy datasets.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📈 Data Visualization & BI</h4>
+      <p>Quantitative dashboards and automated reporting workflows with <strong>Power BI, Seaborn, and Plotly</strong> that turn dense operational metrics into clear decision pathways.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎨 Product & UI/UX Engineering</h4>
+      <p>Glassmorphic design systems and interactive prototypes in <strong>Figma</strong>, translated into responsive web architectures using <strong>React, TypeScript, HTML5, and CSS3</strong>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚙️ Systems & Algorithmic Foundations</h4>
+      <p>Custom data structures, concurrent CPU schedulers, and synchronized IPC engines in <strong>C, C++, and x86 Assembly</strong> with strict bounds on memory and latency.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🚀 Featured Engineering & Analytics Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/ahmadinho11/Obsidian">🔮 Obsidian Portal & Marketplace</a>
       </h3>
-      <p>Esports platform interface and marketplace system designed with high-fidelity glassmorphic Figma prototypes and implemented with a modern front-end stack and optimized backend data pipelines.</p>
+      <p>Esports platform interface and marketplace system engineered from high-fidelity glassmorphic Figma prototypes into a responsive front-end backed by optimized data pipelines.</p>
       <ul>
-        <li>Component-level UI systems engineered for responsiveness and high contrast.</li>
-        <li>Clean architectural separation between catalog structures and client-side views.</li>
+        <li>Component-level UI system engineered for high contrast and responsiveness.</li>
+        <li>Clean architectural separation between catalog structures and client views.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Figma-0f172a?style=flat-square&logo=figma&logoColor=F24E1E" />
+        <img src="https://img.shields.io/badge/HTML5-0f172a?style=flat-square&logo=html5&logoColor=E34F26" />
+        <img src="https://img.shields.io/badge/CSS3-0f172a?style=flat-square&logo=css3&logoColor=1572B6" />
+        <img src="https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=3776AB" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="left">
-        <a href="https://github.com/ahmadinho11/NLP-Course-Evaluation-Dashboard">NLP Course & Exam Analytics Dashboard</a>
+      <h3>
+        <a href="https://github.com/ahmadinho11/NLP-Course-Evaluation-Dashboard">🧠 NLP Course & Exam Analytics</a>
       </h3>
-      <p>End-to-end feedback processing and visualization pipeline that extracts, parses, and surfaces actionable trends from student evaluations and course review datasets.</p>
+      <p>End-to-end feedback processing and visualization pipeline that parses and surfaces actionable trends from student evaluations and course review datasets.</p>
       <ul>
-        <li>Custom text-cleaning pipeline generating contextual word frequencies and sentiment splits.</li>
-        <li>Multi-panel statistical visualizations built for executive review and trend tracking.</li>
+        <li>Custom text-cleaning pipeline generating contextual n-grams and sentiment splits.</li>
+        <li>Multi-panel statistical dashboards built for executive review and trend tracking.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-        <img src="https://img.shields.io/badge/Seaborn-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+        <img src="https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=3776AB" />
+        <img src="https://img.shields.io/badge/Pandas-0f172a?style=flat-square&logo=pandas&logoColor=white" />
+        <img src="https://img.shields.io/badge/Seaborn-0f172a?style=flat-square&logo=python&logoColor=4ade80" />
+        <img src="https://img.shields.io/badge/Power_BI-0f172a?style=flat-square&logo=powerbi&logoColor=F2C811" />
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="left">
-        <a href="https://github.com/ahmadinho11/Deterministic-Transaction-Engine">Deterministic Core & Transaction Orchestrator</a>
+      <h3>
+        <a href="https://github.com/ahmadinho11/Deterministic-Transaction-Engine">⚡ Deterministic Transaction Core</a>
       </h3>
-      <p>High-efficiency transaction and queue management system written in modern C++ completely without STL containers to ensure deterministic memory bounds and minimal latency.</p>
+      <p>High-efficiency transaction and queue management engine written in modern C++ <strong>without STL containers</strong> to guarantee deterministic memory bounds and sub-millisecond latency.</p>
       <ul>
-        <li>Dual-stack circular FIFO queue structures and manual infix-to-postfix parsing engines.</li>
-        <li>Zero memory leaks and deterministic execution verified across synthetic workload benches.</li>
+        <li>Dual-stack circular FIFO queues and manual infix-to-postfix parsing engines.</li>
+        <li>Zero memory leaks verified across synthetic stress-test benchmarks.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-        <img src="https://img.shields.io/badge/Algorithms-232F3E?style=flat-square&logo=diagram-next&logoColor=white" />
-        <img src="https://img.shields.io/badge/Low_Level-555555?style=flat-square" />
+        <img src="https://img.shields.io/badge/C++-0f172a?style=flat-square&logo=c%2B%2B&logoColor=00599C" />
+        <img src="https://img.shields.io/badge/Data_Structures-0f172a?style=flat-square&logo=diagram-next&logoColor=4ade80" />
+        <img src="https://img.shields.io/badge/Zero_STL-0f172a?style=flat-square&logoColor=white" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="left">
-        <a href="https://github.com/ahmadinho11/Operating-Systems-IPC-Schedulers">IPC Synchronization & Process Schedulers</a>
+      <h3>
+        <a href="https://github.com/ahmadinho11/Operating-Systems-IPC-Schedulers">🖥️ OS IPC & Process Schedulers</a>
       </h3>
-      <p>Systems-level operating system engine implementing multi-producer shared memory architectures, thread synchronization mechanisms, and preemptive/non-preemptive CPU scheduling.</p>
+      <p>Systems-level OS engine implementing multi-producer shared memory architectures, thread synchronization primitives, and preemptive/non-preemptive CPU scheduling.</p>
       <ul>
-        <li>Comparative performance benches for FCFS, Round Robin, and Shortest Remaining Time First (SRTF).</li>
-        <li>Ring buffer IPC with reader-writer lock synchronization primitives in pure C.</li>
+        <li>Comparative benchmarks for FCFS, Round Robin, and SRTF scheduling algorithms.</li>
+        <li>Lock-safe ring buffer IPC with reader-writer synchronization in pure C.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-        <img src="https://img.shields.io/badge/POSIX_Threads-555555?style=flat-square" />
+        <img src="https://img.shields.io/badge/C-0f172a?style=flat-square&logo=c&logoColor=A8B9CC" />
+        <img src="https://img.shields.io/badge/Linux-0f172a?style=flat-square&logo=linux&logoColor=FCC624" />
+        <img src="https://img.shields.io/badge/POSIX_Threads-0f172a?style=flat-square&logoColor=4ade80" />
       </p>
     </td>
   </tr>
@@ -101,40 +144,48 @@ I treat software engineering and data science as tightly coupled disciplines. Ra
 
 ---
 
+### 🛠️ Technical Stack
+
 <div align="center">
 
-## Skill Set
+**Systems & Core Languages**  
+![C++](https://img.shields.io/badge/C++-0f172a?style=for-the-badge&logo=c%2B%2B&logoColor=00599C)
+![C](https://img.shields.io/badge/C-0f172a?style=for-the-badge&logo=c&logoColor=A8B9CC)
+![Python](https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=3776AB)
+![x86 Assembly](https://img.shields.io/badge/x86_Assembly-0f172a?style=for-the-badge&logo=assemblyscript&logoColor=4ade80)
+![Arduino C](https://img.shields.io/badge/Arduino_C-0f172a?style=for-the-badge&logo=arduino&logoColor=00979D)
+![SQL](https://img.shields.io/badge/SQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=4479A1)
 
-### Primary
+**Data Science, ML & BI**  
+![Machine Learning](https://img.shields.io/badge/Scikit--Learn-0f172a?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0f172a?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
+![Pandas](https://img.shields.io/badge/Pandas-0f172a?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-0f172a?style=for-the-badge&logo=numpy&logoColor=4DABCF)
+![Power BI](https://img.shields.io/badge/Power_BI-0f172a?style=for-the-badge&logo=powerbi&logoColor=F2C811)
+![Seaborn](https://img.shields.io/badge/Seaborn-0f172a?style=for-the-badge&logo=python&logoColor=4ade80)
+![Plotly](https://img.shields.io/badge/Plotly-0f172a?style=for-the-badge&logo=plotly&logoColor=3F4F75)
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![System Design](https://img.shields.io/badge/System_Design-232F3E?style=for-the-badge&logo=diagram-next&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+**Frontend, Design & Automation**  
+![Figma](https://img.shields.io/badge/Figma-0f172a?style=for-the-badge&logo=figma&logoColor=F24E1E)
+![React](https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-0f172a?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3&logoColor=1572B6)
+![n8n](https://img.shields.io/badge/n8n-0f172a?style=for-the-badge&logo=n8n&logoColor=EA4B71)
+![Selenium](https://img.shields.io/badge/Selenium-0f172a?style=for-the-badge&logo=selenium&logoColor=43B02A)
 
-### Secondary
+**Architecture & Documentation**  
+![System Design](https://img.shields.io/badge/System_Design-0f172a?style=for-the-badge&logo=diagram-next&logoColor=4ade80)
+![LaTeX](https://img.shields.io/badge/LaTeX-0f172a?style=for-the-badge&logo=latex&logoColor=008080)
+![Excel](https://img.shields.io/badge/Excel-0f172a?style=for-the-badge&logo=microsoftexcel&logoColor=217346)
+![PowerPoint](https://img.shields.io/badge/PowerPoint-0f172a?style=for-the-badge&logo=microsoftpowerpoint&logoColor=B7472A)
 
-![x86 Assembly](https://img.shields.io/badge/x86_Assembly-555555?style=for-the-badge&logo=assemblyscript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
-![Arduino C](https://img.shields.io/badge/Arduino_C-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+</div>
 
 ---
 
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmadinho11&bg_color=0d1117&color=4ade80&line=4ade80&point=f8fafc&area=true&hide_border=true" width="100%" />
+  <br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:064e3b&height=100&section=footer" width="100%" />
 </div>
