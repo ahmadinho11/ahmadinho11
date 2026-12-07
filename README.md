@@ -37,8 +37,10 @@
       </ul>
     </td>
 <td width="38%" valign="center" align="center">
-      <img src="https://streak-stats.demolab.com?user=ahmadinho11&theme=dark&hide_border=true&background=0D1117&stroke=1E293B&ring=4ADE80&fire=4ADE80&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=4ADE80&sideLabels=94A3B8&dates=64748B" width="100%" alt="GitHub Streak" />
-    </td>
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmadinho11&show_icons=true&hide_border=true&bg_color=0D1117&title_color=4ADE80&icon_color=4ADE80&text_color=F8FAFC&ring_color=4ADE80" width="100%" alt="GitHub Stats" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadinho11&layout=compact&hide_border=true&bg_color=0D1117&title_color=4ADE80&text_color=F8FAFC" width="100%" alt="Top Languages" />
+</td>
   </tr>
 </table>
 
