@@ -37,10 +37,10 @@
       </ul>
     </td>
 <td width="38%" valign="center" align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ahmadinho11&show_icons=true&hide_border=true&bg_color=0D1117&title_color=4ADE80&icon_color=4ADE80&text_color=F8FAFC&ring_color=4ADE80" width="100%" alt="GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadinho11&layout=compact&hide_border=true&bg_color=0D1117&title_color=4ADE80&text_color=F8FAFC" width="100%" alt="Top Languages" />
-</td>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmadinho11&theme=github_dark" width="100%" alt="GitHub Profile Details" />
+      <br/>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahmadinho11&theme=github_dark" width="100%" alt="Repos per Language" />
+    </td>
   </tr>
 </table>
 
